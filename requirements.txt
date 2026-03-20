@@ -1,0 +1,14 @@
+# Core Frameworks
+google-genai
+numpy
+scikit-learn
+
+# Document Parsing
+pdfplumber
+python-docx
+
+# Natural Language Processing
+nltk
+streamlit
+# env
+python-dotenv
