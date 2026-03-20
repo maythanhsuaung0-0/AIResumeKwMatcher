@@ -1,4 +1,5 @@
 /.git
 /components/__pycache__
+/pages/__pycache__
 .env
 /venv
